@@ -1,0 +1,16 @@
+
+.promo {
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.promo-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.promo-slide img {
+    width: 100%;
+    border-radius: 10px;
+}
